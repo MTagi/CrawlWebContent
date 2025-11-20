@@ -1,0 +1,5 @@
+httpx[http2]>=0.28.1
+selectolax>=0.3.28
+uvloop>=0.21.0; platform_system != "Windows"
+fastapi>=0.115.5
+uvicorn>=0.32.1
